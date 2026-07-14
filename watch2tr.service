@@ -1,0 +1,24 @@
+[Unit]
+Description=Watch torrent directories and add to transmission-daemon
+After=network.target
+Wants=transmission-daemon.service
+
+[Service]
+Type=simple
+ExecStart=/opt/watch2tr/watch2tr.sh
+WorkingDirectory=/opt/watch2tr
+User=root
+Group=root
+
+Restart=always
+RestartSec=5
+
+StandardOutput=journal
+StandardError=journal
+
+NoNewPrivileges=true
+ProtectSystem=full
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
