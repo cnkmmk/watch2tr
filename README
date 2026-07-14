@@ -1,5 +1,5 @@
 本人对 transmission 下载有自定义需求，脚本就根据不同分类规则，把监控目录中的种子传送给 transmission 进行下载。
 
-脚本依赖 transmission-cli 和 inofity-tools
+脚本依赖 transmission-cli 和 inotify-tools
 
 建议安装路径： /opt/watch2tr
